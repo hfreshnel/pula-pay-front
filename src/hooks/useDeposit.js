@@ -43,4 +43,4 @@ export function useDeposit() {
     }, [txId]);
 
     return { txId, status, loading, error, startDeposit };
-}
+};
